@@ -3,7 +3,7 @@ from flask import Flask, render_template
 app = Flask(__name__)
 @app.route('/')
 def home():
-    dev_name = "Thắng"
+    dev_name = "Best Champer"
     dev_title = "Lập trình viên"
     # my_skills = ["Lập trình Scratch", "Python cơ bản", "Python nâng cao", "Lập trình Web", "Lập trình Mobile", "Lập trình Game"]
     my_skills = [
